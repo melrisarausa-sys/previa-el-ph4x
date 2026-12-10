@@ -314,6 +314,11 @@ h1,h2,h3{line-height:1.2}
 html{scroll-padding-top:80px}#inicio{scroll-margin-top:200px}
 .cann .marca-fundo{opacity:.045}
 @media(min-width:1025px){.cann .marca-fundo{left:2%;right:auto;top:3%;translate:none;width:96%;max-width:none;height:94%;max-height:none;object-fit:contain;object-position:50% 50%}}
+@media(max-width:1024px){
+.hdr .wrap,.hdr:not(.scrolled) .wrap{position:relative;justify-content:flex-end}
+.hdr .brand{position:absolute;left:20px;top:50%;margin:0;transform:translate(0,-50%);transition:left .45s,transform .45s}
+.hdr:not(.scrolled) .brand{left:50%;transform:translate(-50%,-50%)}
+}
 </style></head><body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <header class="hdr" id="hdr"><div class="wrap"><a class="brand" href="#inicio"><img src="./logo.webp" width="640" height="556" alt="Eleva Psicologia e Neuropsicologia"></a>
